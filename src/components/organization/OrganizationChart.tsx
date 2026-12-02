@@ -384,8 +384,8 @@ export function OrganizationChart({
         />
         <Panel position="top-left" className="!m-3">
           <div className="rounded-lg border border-[#042558]/10 bg-white/90 px-3 py-2 text-[11px] leading-5 text-[#042558]/60 shadow-sm backdrop-blur">
-            <strong className="block text-[#042558]">Canvas Livre</strong>
-            Arraste os cargos · conecte pelas bolinhas · duplo clique para criar
+            <strong className="block text-[#042558]">Funcionalidades</strong>
+            Arraste os Cargos · Conecte Pelas Bolinhas · Duplo Clique para Criar<br /> Crtl + Scroll para Zoom · Shift + Arraste para Selecionar Múltiplos
           </div>
         </Panel>
         <Panel position="top-right" className="!m-3">

@@ -208,7 +208,7 @@ export function ProjectSidebar({
           to="/projetos"
           className="mb-3 flex items-center gap-1.5 text-xs text-muted-foreground hover:text-foreground"
         >
-          <ArrowLeft className="h-3 w-3" />
+          <ArrowLeft className="h-3 w-3 text-white 300" />
           <span>Todos os Projetos</span>
         </Link>
         <p className="text-xs uppercase tracking-wider text-muted-foreground">Projeto</p>
